@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto+Flex:opsz,wght@8..144,300;8..144,400;8..144,500;8..144,600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 10% 11%;
+    --foreground: 0 0% 96%;
+
+    --card: 0 0% 96%;
+    --card-foreground: 220 10% 11%;
+
+    --popover: 0 0% 96%;
+    --popover-foreground: 220 10% 11%;
+
+    --primary: 211 100% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 10% 18%;
+    --secondary-foreground: 0 0% 96%;
+
+    --muted: 220 10% 22%;
+    --muted-foreground: 220 5% 55%;
+
+    --accent: 211 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 4 100% 59%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 10% 25%;
+    --input: 220 10% 25%;
+    --ring: 211 100% 50%;
+
+    --radius: 2px;
+
+    /* Game card colors - highlighter tones */
+    --card-red: 4 100% 59%;
+    --card-yellow: 48 100% 50%;
+    --card-green: 138 56% 49%;
+    --card-blue: 211 100% 50%;
+
+    /* Surfaces */
+    --surface-paper: 0 0% 96%;
+    --surface-graphite: 220 10% 11%;
+
+    --sidebar-background: 220 10% 8%;
+    --sidebar-foreground: 0 0% 96%;
+    --sidebar-primary: 211 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 10% 15%;
+    --sidebar-accent-foreground: 0 0% 96%;
+    --sidebar-border: 220 10% 20%;
+    --sidebar-ring: 211 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Roboto Flex', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', system-ui, sans-serif;
+    font-weight: 700;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Montserrat', system-ui, sans-serif;
+  }
+  .font-body {
+    font-family: 'Roboto Flex', system-ui, sans-serif;
+  }
+}
